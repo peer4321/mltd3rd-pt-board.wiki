@@ -25,8 +25,8 @@
 |                  | C       |
 |                  | D       |
 
-### Sheet (Player)
+### Sheet (PlayerA)
 
-| Timestamp | Point | Emblem | Max Point |   |   |   |   | Memo |
+| Timestamp                                                               | Point | Emblem | Max Point |   |   |   |   | Memo |
 |-----------|-------|--------|-----------|---|---|---|---|------|
-|           |       |        |           |   |   |   |   |      |
+| =query('Response'!$A2:$F,"select A, C, D where B ='"&Constant!$B$6&"'") |       |        |           |   |   |   |   | =query('Response'!$A2:$F,"select E, F where B ='"&Constant!$B$6&"'") |
