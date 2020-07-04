@@ -1,0 +1,3 @@
+- [ ] Auto update or refresh
+- [ ] Dynamic RGB color code
+- [ ] Improvement on exception handling when loading data
